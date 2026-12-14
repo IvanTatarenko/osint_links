@@ -25,6 +25,11 @@ const usefulLinksPeopleItems: MenuItem[] = [
   },
   {
     icon: <IoPersonSharp />,
+    text: 'UserSearch: імена користувачів, email і телефони (відкриті та платні дані)',
+    url: 'https://usersearch.com/',
+  },
+  {
+    icon: <IoPersonSharp />,
     text: 'Миротворець',
     url: 'https://www.list-org.com/',
   },
